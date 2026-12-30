@@ -1,0 +1,77 @@
+{
+  "dataset": "Telecom Italia Milan, O-RAN SC parsed mirror, 2013-11-01..14, 10-min slots, top-100 cells, train Nov 1-10, test Nov 11-14",
+  "mae_1step_10min": {
+    "persistence": 87.39,
+    "seasonal_naive": 173.89,
+    "ridge": 78.06,
+    "ridge_spatial": 77.3,
+    "lstm": 77.34,
+    "lstm_spatial": 77.08,
+    "gru": 76.56
+  },
+  "mae_rollout_1hour": {
+    "seasonal_naive": 174.31,
+    "ridge": 98.51,
+    "ridge_spatial": 96.32,
+    "lstm": 89.82,
+    "lstm_spatial": 91.37,
+    "gru": 92.07
+  },
+  "rollout_horizon": {
+    "step_minutes": 10,
+    "horizons": {
+      "6_steps_1h": {
+        "lstm": 89.8164051621116,
+        "ridge": 98.50842572466252,
+        "seasonal_naive": 174.30604075259015,
+        "lstm_vs_ridge_pct": 8.82,
+        "lstm_vs_seasonal_pct": 48.47
+      },
+      "12_steps_2h": {
+        "lstm": 99.28208593461603,
+        "ridge": 116.73450748001254,
+        "seasonal_naive": 174.15171608258183,
+        "lstm_vs_ridge_pct": 14.95,
+        "lstm_vs_seasonal_pct": 42.99
+      },
+      "24_steps_4h": {
+        "lstm": 111.43137190268527,
+        "ridge": 142.59637070864963,
+        "seasonal_naive": 174.2220151959874,
+        "lstm_vs_ridge_pct": 21.86,
+        "lstm_vs_seasonal_pct": 36.04
+      }
+    }
+  },
+  "robustness_noise": {
+    "noise": "gaussian on input traffic channels, sigma in z units",
+    "draws_averaged": 3,
+    "mae_1step_by_sigma": {
+      "0.0": {
+        "mae": 77.3371095468512,
+        "std_across_draws": 0.0,
+        "degradation_pct_vs_clean": 0.0
+      },
+      "0.1": {
+        "mae": 80.213591039804,
+        "std_across_draws": 0.024927223519314416,
+        "degradation_pct_vs_clean": 3.72
+      },
+      "0.25": {
+        "mae": 90.49332466285905,
+        "std_across_draws": 0.19795186366971748,
+        "degradation_pct_vs_clean": 17.01
+      },
+      "0.5": {
+        "mae": 114.89946812202216,
+        "std_across_draws": 0.14751734166856798,
+        "degradation_pct_vs_clean": 48.57
+      },
+      "1.0": {
+        "mae": 166.6093376636391,
+        "std_across_draws": 0.062095135122130427,
+        "degradation_pct_vs_clean": 115.43
+      }
+    }
+  }
+}

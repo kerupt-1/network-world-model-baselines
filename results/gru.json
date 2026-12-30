@@ -1,0 +1,16 @@
+{
+  "model": "shared GRU hidden=32 seq=24 epochs=8 (numpy)",
+  "dataset": "Telecom Italia Milan, 2013-11-01..14, top-100 cells",
+  "mae_1step_10min": {
+    "ridge": 78.06,
+    "lstm": 77.34,
+    "gru": 76.56191872458831
+  },
+  "mae_rollout_1hour": {
+    "ridge": 98.51,
+    "lstm": 89.82,
+    "gru": 92.06864188343383
+  },
+  "gru_vs_lstm_1step_pct": 1.0,
+  "gru_vs_lstm_rollout_pct": -2.51
+}

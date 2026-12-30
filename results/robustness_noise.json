@@ -1,0 +1,31 @@
+{
+  "noise": "gaussian on input traffic channels, sigma in z units",
+  "draws_averaged": 3,
+  "mae_1step_by_sigma": {
+    "0.0": {
+      "mae": 77.3371095468512,
+      "std_across_draws": 0.0,
+      "degradation_pct_vs_clean": 0.0
+    },
+    "0.1": {
+      "mae": 80.213591039804,
+      "std_across_draws": 0.024927223519314416,
+      "degradation_pct_vs_clean": 3.72
+    },
+    "0.25": {
+      "mae": 90.49332466285905,
+      "std_across_draws": 0.19795186366971748,
+      "degradation_pct_vs_clean": 17.01
+    },
+    "0.5": {
+      "mae": 114.89946812202216,
+      "std_across_draws": 0.14751734166856798,
+      "degradation_pct_vs_clean": 48.57
+    },
+    "1.0": {
+      "mae": 166.6093376636391,
+      "std_across_draws": 0.062095135122130427,
+      "degradation_pct_vs_clean": 115.43
+    }
+  }
+}

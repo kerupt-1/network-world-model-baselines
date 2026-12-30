@@ -1,0 +1,26 @@
+{
+  "step_minutes": 10,
+  "horizons": {
+    "6_steps_1h": {
+      "lstm": 89.8164051621116,
+      "ridge": 98.50842572466252,
+      "seasonal_naive": 174.30604075259015,
+      "lstm_vs_ridge_pct": 8.82,
+      "lstm_vs_seasonal_pct": 48.47
+    },
+    "12_steps_2h": {
+      "lstm": 99.28208593461603,
+      "ridge": 116.73450748001254,
+      "seasonal_naive": 174.15171608258183,
+      "lstm_vs_ridge_pct": 14.95,
+      "lstm_vs_seasonal_pct": 42.99
+    },
+    "24_steps_4h": {
+      "lstm": 111.43137190268527,
+      "ridge": 142.59637070864963,
+      "seasonal_naive": 174.2220151959874,
+      "lstm_vs_ridge_pct": 21.86,
+      "lstm_vs_seasonal_pct": 36.04
+    }
+  }
+}
